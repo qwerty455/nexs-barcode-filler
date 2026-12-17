@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NexS Barcode Filler</string>
+    <string name="accessibility_desc">Fills barcodes into active scan inputs and reads PID status for CSV reports.</string>
+</resources>
